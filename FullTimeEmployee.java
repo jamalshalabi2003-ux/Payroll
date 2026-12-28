@@ -14,7 +14,7 @@ public class FullTimeEmployee extends Employee {
         return baseSalary + allowance;
     }
 
-    // 10% من الراتب الأساسي × درجة التقييم
+
     @Override
     public double calculateBonus(double performanceScore) {
         return baseSalary * 0.10 * performanceScore;
