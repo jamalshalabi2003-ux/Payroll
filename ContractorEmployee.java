@@ -6,7 +6,7 @@ public class ContractorEmployee extends Employee {
 
     public ContractorEmployee(String id, String name, LocalDate joinDate,
                               int hourlyRate, int hoursWorked) {
-        super(id, name, 0, joinDate); // الراتب الأساسي = 0
+        super(id, name, 0, joinDate);  
         this.hourlyRate = hourlyRate;
         this.hoursWorked = hoursWorked;
     }
@@ -16,7 +16,7 @@ public class ContractorEmployee extends Employee {
         return hourlyRate * hoursWorked;
     }
 
-    // 500$ فقط إذا كان التقييم أعلى من 4.0
+
     @Override
     public double calculateBonus(double performanceScore) {
         return performanceScore > 4.0 ? 500 : 0;
