@@ -18,13 +18,13 @@ public abstract class Employee implements Comparable<Employee>, Taxable, BonusCa
     @Override
     public abstract double calculateBonus(double performanceScore);
 
-    // الضريبة 15% من الدخل (صافي الراتب)
+
     @Override
     public double calculateTax() {
         return calculateNetSalary() * TAX_RATE;
     }
 
-    // ترتيب تنازلي: من الأعلى دخلاً إلى الأقل
+
     @Override
     public int compareTo(Employee other) {
         return Double.compare(other.calculateNetSalary(), this.calculateNetSalary());
